@@ -1,0 +1,13 @@
+10
+10
+B
+B X X X X X X B W X
+X X X X X X X X X X
+X X X X X X X X W B
+X X X W B X X X X X
+X X X B W X X X X X
+X X X X X X X X B W
+X X X X X X B B B B
+B X X X X X X X W B
+B X X X X X X B W X
+X X X X X X X X X X
